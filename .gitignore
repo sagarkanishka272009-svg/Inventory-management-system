@@ -1,0 +1,6 @@
+inventory
+inventory.exe
+*.o
+inventory.tmp
+.vscode/
+.idea/
