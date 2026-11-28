@@ -1,47 +1,44 @@
-# Inventory Management System in C
+# Product Inventory Management System (C)
 
-A menu-driven intermediate-level project written in C. It uses structures, functions, arrays, searching, and file handling to manage product stock and preserve records between runs.
+A beginner-friendly menu-driven C project based on the notebook implementation. It stores up to **5 products** using arrays.
 
-## Features
-- Add products with unique IDs
-- Display all products
-- Search for a product by ID
-- Update product details
-- Delete products
-- Calculate total inventory value
-- Show low-stock products (quantity at or below 5)
-- Save records in a text file
+## Menu options
+1. Add Product
+2. Search Product by ID
+3. Display All Products
+4. Update Product Quantity
+5. Exit
 
-## Requirements
-- GCC or another C compiler
-- Terminal or Command Prompt
+## Product details
+Each product has:
+- Product ID (`int`)
+- Product Name (`char`)
+- Product Price (`float`)
+- Product Quantity (`int`)
+
+## C concepts used
+- Arrays
+- `do-while` loop
+- `switch` statement
+- `for` loop
+- `if-else` conditions
+- Input and output using `scanf()` and `printf()`
 
 ## Compile and run
 
-**Linux / macOS**
+Using GCC:
+
 ```bash
-gcc -std=c11 -Wall -Wextra -o inventory main.c
+gcc main.c -o inventory
 ./inventory
 ```
 
-**Windows (MinGW)**
+On Windows:
+
 ```bash
-gcc -std=c11 -Wall -Wextra -o inventory.exe main.c
+gcc main.c -o inventory.exe
 inventory.exe
 ```
 
-The program creates `inventory.txt` in the current working directory when products are saved. Keep that file beside the program when you run it again.
-
-## Data format
-Each record is stored as:
-`ID|Name|Quantity|Price`
-
-Product names cannot be empty or contain the `|` character.
-
-## Concepts demonstrated
-- Structures and arrays
-- Functions and modular programming
-- Loops and conditional statements
-- File handling
-- Searching, updating, and deleting records
-- Basic input validation
+## Note
+This version keeps product details in arrays while the program is running. The data is not saved after the program exits.
